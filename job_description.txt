@@ -1,0 +1,10 @@
+We are looking for a Python Developer with strong knowledge of Natural Language Processing.
+The candidate should have experience working with spaCy, NLP preprocessing techniques,
+and text vectorization methods such as Word2Vec.
+
+Required skills include Python programming, data cleaning, tokenization, lemmatization,
+and similarity measurement using cosine similarity. Familiarity with machine learning
+libraries and handling text data from multiple file formats is a plus.
+
+The role involves analyzing resumes, extracting relevant information, and ranking
+candidates based on their suitability for the job description.
